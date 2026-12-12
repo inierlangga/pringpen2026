@@ -12,8 +12,8 @@ export function initCountdown() {
 
   if (!daysEl || !hoursEl || !minutesEl || !secondsEl) return;
 
-  // Target Date: Minggu, 13 Desember 2026 08:00:00 WIB (UTC+7)
-  const targetDate = new Date('2026-12-13T08:00:00+07:00').getTime();
+  // Target Date: Minggu, 13 Desember 2026 16:00:00 WIB (UTC+7)
+  const targetDate = new Date('2026-12-13T16:00:00+07:00').getTime();
 
   function pad(num) {
     return num < 10 ? `0${num}` : `${num}`;
