@@ -84,9 +84,14 @@
 
         <!-- Desktop Action CTA -->
         <div class="nav-actions">
-          <a href="#kategori-lomba" class="btn btn-primary btn-sm">
-            Daftar Lomba
-          </a>
+          <div class="hero-tooltip-container hero-tooltip-container--bottom">
+            <a href="javascript:void(0)" class="btn btn-primary btn-sm disabled-btn" role="button" aria-disabled="true" title="PRINGPEN 2026 telah usai">
+              Daftar Lomba
+            </a>
+            <div class="hero-tooltip-bubble" role="tooltip" aria-hidden="true">
+              PRINGPEN 2026 telah usai
+            </div>
+          </div>
           <!-- Mobile Toggle Button -->
           <button id="nav-toggle" class="nav-toggle" aria-label="Buka Menu Navigasi" aria-expanded="false" aria-controls="mobile-drawer">
             <span></span>
@@ -165,17 +170,22 @@
 
         <!-- Hero Action Buttons -->
         <div class="hero-actions">
-          <!-- CTA 1: Daftar Lomba (Teks: "Daftar") -->
-          <a href="#kategori-lomba" class="btn btn-primary btn-lg">
-            Daftar Lomba
-          </a>
-          <!-- CTA 2: Ticketing Acara Puncak (Otomatis buka pada 24 Nov 2026 09.00 WIB) -->
+          <!-- CTA 1: Daftar Lomba -->
+          <div class="hero-tooltip-container" id="daftar-lomba-container">
+            <a href="javascript:void(0)" class="btn btn-primary btn-lg disabled-btn" role="button" aria-disabled="true" title="PRINGPEN 2026 telah usai" id="daftar-lomba-btn">
+              Daftar Lomba
+            </a>
+            <div class="hero-tooltip-bubble" id="daftar-lomba-bubble" role="tooltip" aria-hidden="true">
+              PRINGPEN 2026 telah usai
+            </div>
+          </div>
+          <!-- CTA 2: Ticketing Acara Puncak -->
           <div class="hero-tooltip-container" id="ticketing-container">
-            <a href="javascript:void(0)" class="btn btn-secondary btn-lg ticketing-btn disabled-btn" role="button" aria-disabled="true" title="Ticketing Acara Puncak dibuka 24 November 2026 pukul 09.00 WIB" id="ticketing-btn">
+            <a href="javascript:void(0)" class="btn btn-secondary btn-lg ticketing-btn disabled-btn" role="button" aria-disabled="true" title="PRINGPEN 2026 telah usai" id="ticketing-btn">
               Ticketing Acara Puncak
             </a>
             <div class="hero-tooltip-bubble" id="ticketing-bubble" role="tooltip" aria-hidden="true">
-              Ticketing dibuka 24 Nov 2026, 09.00 WIB
+              PRINGPEN 2026 telah usai
             </div>
           </div>
         </div>

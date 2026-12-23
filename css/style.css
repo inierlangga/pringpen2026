@@ -1392,7 +1392,7 @@ button, input, textarea, select {
   margin-top: 0.75rem;
 }
 
-/* Hero Ticketing Button & Tooltip */
+/* Hero Action Buttons & Tooltip */
 .hero-tooltip-container {
   position: relative;
   display: inline-flex;
@@ -1400,15 +1400,34 @@ button, input, textarea, select {
   justify-content: center;
 }
 
+.btn.disabled-btn,
 .ticketing-btn.disabled-btn {
   cursor: not-allowed;
-  opacity: 0.88;
+  opacity: 0.85;
 }
 
+.btn.disabled-btn:hover {
+  transform: none;
+}
+
+.btn.disabled-btn:hover::before {
+  left: -100%;
+  transition: none;
+}
+
+.btn-primary.disabled-btn:hover {
+  background: var(--color-accent);
+  color: #07131F;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.3);
+}
+
+.btn-secondary.disabled-btn:hover,
 .ticketing-btn.disabled-btn:hover {
   transform: none;
   background: rgba(16, 42, 67, 0.95);
+  color: var(--color-text-main);
   border-color: rgba(249, 168, 38, 0.45);
+  box-shadow: none;
 }
 
 .hero-tooltip-bubble {
@@ -1452,6 +1471,29 @@ button, input, textarea, select {
   opacity: 1;
   visibility: visible;
   transform: translateX(-50%) translateY(0);
+}
+
+.hero-tooltip-container--bottom .hero-tooltip-bubble {
+  bottom: auto;
+  top: calc(100% + 11px);
+  left: auto;
+  right: 0;
+  transform: translateY(-6px);
+}
+
+.hero-tooltip-container--bottom .hero-tooltip-bubble::after {
+  top: auto;
+  bottom: 100%;
+  left: auto;
+  right: 28px;
+  transform: none;
+  border-color: transparent transparent rgba(11, 29, 48, 0.96) transparent;
+}
+
+.hero-tooltip-container--bottom:hover .hero-tooltip-bubble,
+.hero-tooltip-container--bottom:focus-within .hero-tooltip-bubble,
+.hero-tooltip-container--bottom.active-tooltip .hero-tooltip-bubble {
+  transform: translateY(0);
 }
 
 @media (max-width: 480px) {
