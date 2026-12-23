@@ -1016,6 +1016,36 @@ button, input, textarea, select {
   color: var(--color-text-muted);
 }
 
+/* Event Concluded Banner ("Sampai Jumpa di PRINGPEN 2027") */
+.countdown-wrapper.countdown-finished {
+  padding: 1rem 1.75rem;
+}
+
+.countdown-ethnic-header.countdown-finished-header {
+  margin: 0 auto;
+}
+
+.countdown-ethnic-header .countdown-finished-title {
+  font-size: clamp(0.95rem, 1.5vw, 1.25rem);
+  letter-spacing: 0.08em;
+}
+
+.countdown-ethnic-header .countdown-finished-title .ethnic-date {
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+@media (max-width: 480px) {
+  .countdown-wrapper.countdown-finished {
+    padding: 0.85rem 1rem;
+  }
+  .countdown-ethnic-header .countdown-finished-title {
+    font-size: 0.85rem;
+    white-space: normal;
+    text-align: center;
+  }
+}
+
 /* --------------------------------------------------------------------------
    4. MODAL DIALOG
    -------------------------------------------------------------------------- */

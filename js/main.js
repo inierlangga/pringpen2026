@@ -5,7 +5,6 @@
 
 import { initPreloader } from './preloader.js';
 import { initNavbar } from './navbar.js';
-import { initCountdown } from './countdown.js';
 import { initCarousel } from './carousel.js';
 import { initFaqAccordion } from './faq.js';
 import { initScrollAnimations } from './scroll-animations.js';
@@ -327,7 +326,6 @@ function initCompModal() {
 document.addEventListener('DOMContentLoaded', () => {
   initPreloader();
   initNavbar();
-  initCountdown();
   initCategoryCards();
   initCompModal();
   initCarousel();
